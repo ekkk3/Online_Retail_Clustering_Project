@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc --track-changes=all \"C:/Users/Admin/Downloads/LANG.docx\" -o /tmp/lang.md)",
+      "Read(//tmp/**)",
+      "Bash(python \"C:/Users/Admin/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/c4c1b6a4-808a-49e7-ae37-b61f574385e8/e337249f-f52c-4ddc-b75b-d28c18fc2bcf/skills/docx/scripts/office/unpack.py\" \"C:/Users/Admin/Downloads/LANG.docx\" /tmp/lang_unpacked/)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
